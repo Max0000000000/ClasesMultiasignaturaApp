@@ -1,0 +1,28 @@
+## Ignore Visual Studio temporary files, build results, and user settings
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+x64/
+x86/
+build/
+bin/
+obj/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio 2015/2017/2019/2022 cache directory
+.vs/
+
+# FPDF temporary files or python caches
+__pycache__/
+*.pyc
+
+# Temporary office/pdf lock files
+~$*
